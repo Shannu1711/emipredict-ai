@@ -6,7 +6,9 @@ An ML platform that answers two questions about a loan applicant from a single p
 
 Trained on 404,800 records across five loan types (e-commerce, home appliances, vehicle, personal, education). Both tasks are served live by a Streamlit app (`/app`).
 
-**Live demo:** _add your Streamlit Cloud URL here after deploying_
+### 🚀 Live Application
+
+[Launch EMIPredict AI](https://emipredict-ai-shannu1711.streamlit.app)
 
 ---
 
